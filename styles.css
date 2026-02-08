@@ -159,9 +159,9 @@ a:hover {
   color: #E58411;
 }
 
-/* footer */
+/* FOOTER */
 .footer {
-  background-color: #f7f77f;
+  background-color: #F7F7F7;
 }
 
 .footer-contenido {
@@ -169,9 +169,12 @@ a:hover {
   justify-content: space-between;
   align-items: center;
 
-  footer-contenido span {
-    font-weight: 500;
-  }
+  padding: 24px;
+}
+
+.footer-contenido span {
+  font-weight: 500;
+}
 
 .footer-contenido nav {
   display: flex;
